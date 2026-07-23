@@ -1,0 +1,97 @@
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/bin/Debug/net10.0/appsettings.Development.json
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/bin/Debug/net10.0/appsettings.json
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/bin/Debug/net10.0/PRIMEIRO PROJETO MVC.staticwebassets.runtime.json
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/bin/Debug/net10.0/PRIMEIRO PROJETO MVC.staticwebassets.endpoints.json
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/bin/Debug/net10.0/PRIMEIRO PROJETO MVC
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/bin/Debug/net10.0/PRIMEIRO PROJETO MVC.deps.json
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/bin/Debug/net10.0/PRIMEIRO PROJETO MVC.runtimeconfig.json
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/bin/Debug/net10.0/PRIMEIRO PROJETO MVC.dll
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/bin/Debug/net10.0/PRIMEIRO PROJETO MVC.pdb
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/PRIMEIRO PROJETO MVC.GeneratedMSBuildEditorConfig.editorconfig
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/PRIMEIRO PROJETO MVC.AssemblyInfoInputs.cache
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/PRIMEIRO PROJETO MVC.AssemblyInfo.cs
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/PRIMEIRO PROJETO MVC.csproj.CoreCompileInputs.cache
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/PRIMEIRO PROJETO MVC.MvcApplicationPartsAssemblyInfo.cache
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/PRIMEIRO PROJETO MVC.RazorAssemblyInfo.cache
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/PRIMEIRO PROJETO MVC.RazorAssemblyInfo.cs
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/scopedcss/bundle/PRIMEIRO PROJETO MVC.styles.css
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/scopedcss/projectbundle/PRIMEIRO PROJETO MVC.bundle.scp.css
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/fsu3e7ggfk-{0}-b9sayid5wm-b9sayid5wm.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/iosbd7fizd-{0}-61n19gt1b8-61n19gt1b8.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/0japin74k2-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/fswgchreyx-{0}-bqjiyaj88i-bqjiyaj88i.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/ls7kbgc5ha-{0}-c2jlpeoesf-c2jlpeoesf.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/wpxkv2dp9a-{0}-erw9l3u2r3-erw9l3u2r3.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/1igh4r8v57-{0}-aexeepp0ev-aexeepp0ev.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/prd3j681ej-{0}-d7shbmvgxk-d7shbmvgxk.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/dpa6cpsch1-{0}-ausgxo2sd3-ausgxo2sd3.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/tw4cyf1180-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/mckbk2qcl1-{0}-cosvhxvwiu-cosvhxvwiu.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/ua6kuwdnra-{0}-ub07r2b239-ub07r2b239.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/xdh3chie8k-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/2qbwiiomnh-{0}-b7pk76d08c-b7pk76d08c.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/jmpt4gojjz-{0}-fsbi9cje9m-fsbi9cje9m.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/2ifml4hx5b-{0}-rzd6atqjts-rzd6atqjts.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/tkjsmxth8c-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/85efjjkd50-{0}-dxx9fxp4il-dxx9fxp4il.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/ytm7llruru-{0}-jd9uben2k1-jd9uben2k1.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/x6t29wkhzh-{0}-khv3u5hwcm-khv3u5hwcm.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/e6syl0gqdg-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/v4tc5u1du9-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/wo91mwz9cz-{0}-c2oey78nd0-c2oey78nd0.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/rursz35d2c-{0}-tdbxkamptv-tdbxkamptv.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/5an3yohub0-{0}-j5mq2jizvt-j5mq2jizvt.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/85ajkg4sdc-{0}-06098lyss8-06098lyss8.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/k2wy70uhio-{0}-nvvlpmu67g-nvvlpmu67g.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/oyjouxsf7t-{0}-s35ty4nyc5-s35ty4nyc5.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/myqyljk9ay-{0}-pj5nd1wqec-pj5nd1wqec.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/1fl6wxfudw-{0}-46ein0sx1k-46ein0sx1k.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/qcwpl1nfxp-{0}-v0zj4ognzu-v0zj4ognzu.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/nlw1no00w2-{0}-37tfw0ft22-37tfw0ft22.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/x1g9qy50uy-{0}-hrwsygsryq-hrwsygsryq.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/jg2oo9y1vo-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/f0h6os3wop-{0}-ft3s53vfgj-ft3s53vfgj.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/86gopvz4rz-{0}-6cfz1n2cew-6cfz1n2cew.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/ivut0wc705-{0}-6pdc2jztkx-6pdc2jztkx.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/vg3lqqxk73-{0}-493y06b0oq-493y06b0oq.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/1i45vuclkb-{0}-iovd86k7lj-iovd86k7lj.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/y3o34vrjl8-{0}-vr1egmr9el-vr1egmr9el.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/2lg4lryzvd-{0}-kbrnm935zg-kbrnm935zg.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/u1uwn6ti7g-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/02sr48pqub-{0}-y7v9cxd14o-y7v9cxd14o.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/4paqgcmuyi-{0}-notf2xhcfb-notf2xhcfb.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/ooha5czlsd-{0}-h1s4sie4z3-h1s4sie4z3.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/h8j1uw0lkl-{0}-63fj8s7r0e-63fj8s7r0e.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/8xfp624n75-{0}-0j3bgjxly4-0j3bgjxly4.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/oilsvh5c64-{0}-47otxtyo56-47otxtyo56.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/tfg1hqpinb-{0}-4v8eqarkd7-4v8eqarkd7.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/1fim0rjqan-{0}-356vix0kms-356vix0kms.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/q2d51kuxk4-{0}-83jwlth58m-83jwlth58m.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/diqhmc18dn-{0}-mrlpezrjn3-mrlpezrjn3.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/rsipgdzkbo-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/e68kjk3o2k-{0}-ag7o75518u-ag7o75518u.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/seyfkag83a-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/r5zg3r41s2-{0}-0i3buxo5is-0i3buxo5is.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/r8w885leo4-{0}-o1o13a6vjx-o1o13a6vjx.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/cdvbd5lau7-{0}-ttgo8qnofa-ttgo8qnofa.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/dt83czrhso-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/fkv4to1r7b-{0}-muycvpuwrr-muycvpuwrr.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/dkg9yklg1o-{0}-87fc7y1x7t-87fc7y1x7t.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/35op2jr2rs-{0}-mlv21k5csn-mlv21k5csn.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/1pjnaaqg7q-{0}-z4nof23sqt-z4nof23sqt.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/compressed/fwaxcac37m-{0}-z4nof23sqt-z4nof23sqt.gz
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/staticwebassets.build.json
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/staticwebassets.development.json
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/swae.build.ex.cache
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/PRIMEIRO PROJETO MVC.dll
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/refint/PRIMEIRO PROJETO MVC.dll
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/PRIMEIRO PROJETO MVC.pdb
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/PRIMEIRO PROJETO MVC.genruntimeconfig.cache
+/Users/DS2/Desktop/PRIMEIRO PROJETO MVC/obj/Debug/net10.0/ref/PRIMEIRO PROJETO MVC.dll
